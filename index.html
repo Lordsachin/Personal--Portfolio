@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sachin Krishna K R | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --bg-base: #0a0808;
+            --stripe-dark: #120e0e;
+            --accent-green: #599b00;
+            --pink-bg: #f9d8d6;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+            line-height: 1.6;
+            color: #b0b0b0;
+        }
+
+        /* Floating Nav Bar - Pill Style */
+        .nav-pill {
+            background: rgba(30, 25, 25, 0.7);
+            backdrop-filter: blur(16px);
+            border-radius: 12px;
+            padding: 0.6rem 2.5rem;
+            margin-top: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Profile Circle Styling */
+        .profile-mask {
+            width: 100%;
+            max-width: 440px;
+            aspect-ratio: 1;
+            background-color: var(--pink-bg);
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            position: relative;
+        }
+
+        .profile-mask img {
+            width: 95%;
+            height: auto;
+            object-fit: cover;
+            z-index: 1;
+        }
+
+        /* Precise Lime Green Button */
+        .btn-lime {
+            background: var(--accent-green);
+            color: white;
+            padding: 1.1rem 2.2rem;
+            border-radius: 8px;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 0 40px rgba(89, 155, 0, 0.35);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-lime:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 60px rgba(89, 155, 0, 0.55);
+        }
+
+        /* Forced Horizontal Layout for Laptop/Desktop */
+        @media (min-width: 1024px) {
+            .hero-grid {
+                display: grid;
+                grid-template-columns: repeat(12, 1fr);
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 w-full flex justify-center z-50 px-3">
+        <div class="nav-pill flex items-center justify-center gap-4 md:gap-10 w-full max-w-5xl">
+            <nav class="flex flex-wrap justify-center items-center gap-4 md:gap-10">
+                <a href="#home" class="text-xs uppercase tracking-[0.2em] text-white/50 hover:text-white transition-colors">Home</a>
+                <a href="#internships" class="text-xs uppercase tracking-[0.2em] text-white/50 hover:text-white transition-colors">Internships</a>
+                <a href="#projects" class="text-xs uppercase tracking-[0.2em] text-white/50 hover:text-white transition-colors">Projects</a>
+                <a href="#certificates" class="text-xs uppercase tracking-[0.2em] text-white/50 hover:text-white transition-colors">Certificates</a>
+                <a href="#contact" class="text-xs uppercase tracking-[0.2em] text-white/50 hover:text-white transition-colors">Get In Touch</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main id="home" class="min-h-screen flex items-center px-6 md:px-20 lg:px-32 scroll-mt-28">
+        <div class="max-w-7xl mx-auto hero-grid gap-16 lg:gap-24 w-full">
+            
+            <!-- Hero Text (Left side) -->
+            <div class="col-span-1 lg:col-span-7 space-y-10 py-12">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1]">
+                    Sachin Krishna K R
+                </h1>
+                
+                <p class="mono text-base md:text-lg max-w-2xl leading-relaxed">
+                    I'm a Computer Science undergraduate interested in full-stack development and data science, with a solid foundation in Python, Databases and Web Development. I focus on building practical applications, analysing data for real insights, and improving through hands-on problem solving.
+                </p>
+
+                <div class="pt-4">
+                    <a href="#internships" class="btn-lime mono text-sm tracking-widest uppercase">
+                        Let's get started
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </div>
+        
+            <!-- Profile Image (Right side) -->
+            <div class="col-span-1 lg:col-span-5 flex justify-center lg:justify-end">
+                <div class="profile-mask shadow-2xl">
+                    <!-- Placeholder to match the image structure -->
+                    <img src="profilepic.png" alt="Sachin Krishna K R">
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Internships Section -->
+    <section id="internships" class="min-h-screen flex items-center px-6 md:px-20 lg:px-32 py-20 scroll-mt-28">
+        <div class="max-w-7xl mx-auto hero-grid gap-16 lg:gap-24 w-full">
+
+            <div class="col-span-1 lg:col-span-7 space-y-8">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-tight leading-[1.1]">
+                    Internships
+                </h2>
+
+                <div class="mono text-lg md:text-2xl space-y-2 text-white">
+                    <p>Research Intern - SRM Institutes</p>
+                    <p>March 2026 - Present</p>
+                </div>
+
+                <p class="mono text-base md:text-lg max-w-3xl leading-relaxed text-white">
+                    Working as an intern, contributing to ongoing development tasks under a Non-Disclosure Agreement (NDA). Assisted in designing, developing, and testing  components while collaborating with the team. Gained hands-on experience in problem solving, debugging, and real-world development workflows.
+                </p>
+            </div>
+
+            <div class="col-span-1 lg:col-span-5 flex justify-center lg:justify-end">
+                <div class="bg-white p-4 md:p-6 shadow-2xl">
+                    <img class="w-[320px] h-[320px] object-cover" src="Intern_image.jpeg" alt="Internship illustration">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="min-h-screen flex items-center px-6 md:px-20 lg:px-32 py-20 scroll-mt-28">
+        <div class="w-full max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Projects</h2>
+
+            <div class="mono text-white text-lg md:text-2xl mt-10 space-y-2">
+                <p>1.Solar System Simulation using Python</p>
+            </div>
+            <p class="mono text-white text-base md:text-lg leading-relaxed max-w-5xl">
+                Built a simulation of planetary motion using sine and cosine functions to model circular orbits. Used graphical libraries to visualise planet movement around the sun. This project helped me understand mathematical modelling and animation.
+            </p>
+            <p class="mono text-white text-base md:text-lg leading-relaxed max-w-5xl">
+                Technologies: Python, Pygame, Math, Matplotlib
+            </p>
+
+            <div class="mono text-white text-lg md:text-2xl mt-12 space-y-2">
+                <p>2.Hostel Management System</p>
+            </div>
+            <p class="mono text-white text-base md:text-lg leading-relaxed max-w-5xl">
+                Developed a Hostel Management System to manage student records, room allocation, and hostel details efficiently. Implemented features for adding, updating, and deleting student information along with room management. Designed the system to simulate real-world hostel administration workflow.
+            </p>
+            <p class="mono text-white text-base md:text-lg leading-relaxed max-w-5xl">
+                Technologies: HTML, CSS, Javascript, Firebase
+            </p>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="min-h-screen flex items-center px-6 md:px-20 lg:px-32 py-20 scroll-mt-28">
+        <div class="w-full max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Certifications</h2>
+
+            <div class="mono text-white text-base md:text-2xl mt-10 space-y-5 max-w-6xl">
+                <p>- Google Data Analytics - Prepare Data for Exploration (2025)</p>
+                <p>- Google Data Analytics - Ask Questions to Make Data-Driven Decisions (2025)</p>
+                <p>- Google Data Analytics - Foundations: Data, Data, Everywhere (2025)</p>
+                <p>- NPTEL - Python for Data Science (2025)</p>
+                <p>- German A1 Language Certification (2024)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="min-h-screen flex items-center px-6 md:px-20 lg:px-32 py-20 scroll-mt-28">
+        <div class="w-full max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Get In touch</h2>
+
+            <div class="mono text-white text-base md:text-2xl mt-10 max-w-6xl">
+                <p>Feel free to contact me for internships, collaborations, or project opportunities.</p>
+                <p>Name: Sachin Krishna K R</p>
+                <p>Email: krsachinkrishna13@gmail.com</p>
+                <p>Location: Chennai, India</p>
+                <div class="pt-3">
+                    <a href="https://github.com/Lordsachin" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                        <img src="github_icon (1).jpeg" alt="GitHub" class="w-8 h-8 md:w-10 md:h-10 object-cover rounded-full hover:opacity-80 transition-opacity">
+                    </a>
+                    <a href="https://www.linkedin.com/in/sachin-krishna-9b731430b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                        <img src="linkedin_icon.jpeg" alt="LinkedIn" class="w-8 h-8 md:w-10 md:h-10 object-cover rounded-full hover:opacity-80 transition-opacity">
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
